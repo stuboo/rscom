@@ -1,10 +1,10 @@
 ---
 layout: page
-title: How Does Uterine Prolapse Feel?
+title: "What Uterine Prolapse Feels Like, and Does It Hurt?"
 nav_order: 8
 parent: Pelvic Organ Prolapse
 condition_name: Uterine Prolapse
-description: "Uterine prolapse usually feels like a bulge, pressure, or heaviness low in the pelvis that eases lying down. How bad it feels rarely matches the exam."
+description: "Most women feel a bulge, pressure, or heaviness that eases when they lie down. When prolapse causes pain, when it doesn't, and why the feeling doesn't match the stage."
 permalink: /conditions/prolapse/how-does-uterine-prolapse-feel
 published: true
 nav_exclude: true

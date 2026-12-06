@@ -1,9 +1,9 @@
 ---
 layout: persona
-title: "Urinary Incontinence After Childbirth"
+title: "Still Leaking Months After Childbirth? When It Won't Resolve"
 parent: Life Stages & Pelvic Health
 nav_order: 2
-description: "Postpartum urinary leakage is common but treatable. Learn when it resolves on its own and when to seek specialist care."
+description: "Up to a third of new mothers leak urine. If you're still leaking at 3 months, it probably won't go away on its own. In one study, 92% still leaked at 5 years. What helps."
 permalink: /life-stages/incontinence-after-childbirth
 condition_name: Urinary Incontinence
 nav_exclude: true

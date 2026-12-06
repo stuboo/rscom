@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Enterocele: Symptoms, Diagnosis, and Treatment"
+title: "Enterocele (Small Bowel Prolapse): Symptoms and Treatment"
 nav_title: "Enterocele"
 nav_order: 4
 parent: Pelvic Organ Prolapse

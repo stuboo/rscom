@@ -1,6 +1,6 @@
 ---
 layout: persona
-title: "Can Weight Gain Cause Bladder Leakage?"
+title: "Can Being Overweight Cause Bladder Leakage?"
 parent: Life Stages & Pelvic Health
 nav_order: 10
 description: "Extra weight presses on your bladder all day. Women with a BMI of 30 to 34 are about 3 times as likely to have severe stress leaks, and losing about 8% can cut leaks nearly in half."

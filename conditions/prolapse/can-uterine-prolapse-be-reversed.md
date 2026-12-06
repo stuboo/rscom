@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Can Uterine Prolapse Be Reversed?
+title: "Can Prolapse Be Reversed? What Therapy and Surgery Can Do"
 nav_order: 7
 parent: Pelvic Organ Prolapse
 condition_name: Uterine Prolapse
-description: "Pelvic floor therapy and a pessary relieve uterine prolapse symptoms but don't move the anatomy back. Surgery restores it. What reversal really means."
+description: "Pelvic floor therapy helped 57% of women in the largest trial, and a pessary relieves symptoms, but neither puts the anatomy back. Surgery does. What to expect."
 permalink: /conditions/prolapse/can-uterine-prolapse-be-reversed
 published: true
 nav_exclude: true

@@ -1,9 +1,9 @@
 ---
 layout: question
-title: "When Should I See a Doctor for Urinary Incontinence?"
+title: "When to See a Doctor for Bladder Leakage, and Which One"
 parent: Urinary Incontinence
 nav_order: 15
-description: "If bladder leakage is affecting your daily life, it's time to see a specialist. Learn the signs that indicate you should seek help."
+description: "You don't have to wait until leaking runs your life. Signs worth a visit, which ones mean sooner, and whether you need a referral to see a urogynecologist."
 permalink: /conditions/incontinence/when-should-i-see-a-doctor-for-incontinence
 condition_name: Urinary Incontinence
 parent_condition_url: /conditions/urinary-incontinence

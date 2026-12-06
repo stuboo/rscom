@@ -1,11 +1,11 @@
 ---
 layout: page
-title: "Vaginal Prolapse Repair: How Surgery Fixes Prolapse"
+title: "How to Fix Vaginal Prolapse: Repair Surgery Explained"
 nav_title: "Vaginal Prolapse Repair"
 procedure_name: "Vaginal Prolapse Repair"
 parent: Prolapse Treatments
 nav_order: 6
-description: "How I fix prolapse through the vagina, with no belly incision: apical suspension, front and back wall repair, success rates, and when surgery can wait."
+description: "Almost all prolapse repair today is minimally invasive, through the vagina or laparoscopically. How vaginal repair works, success rates, and when surgery can wait."
 permalink: /treatments/prolapse/vaginal-prolapse-repair
 published: true
 last_modified_at: 2026-09-06

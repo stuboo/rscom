@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Altaviva Tibial Nerve Implant
+title: "Altaviva Implant: Procedure, Side Effects, vs InterStim"
 procedure_name: "Implantable Tibial Neuromodulation (Altaviva)"
 parent: Urinary Incontinence Treatments
 nav_order: 5
-description: "Altaviva is a small ankle implant that treats urge incontinence through the tibial nerve. How it works, who it's for, and how it compares to InterStim and Botox."
+description: "I implant Altaviva, a small ankle device for urge incontinence that can go in under local numbing. Who it suits, side effects, charging, and how it compares to InterStim."
 permalink: /treatments/urinary-incontinence/altaviva
 published: true
 last_modified_at: 2026-11-03
