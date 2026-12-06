@@ -1,0 +1,29 @@
+{%- comment -%}
+  GA4 conversion events. One delegated listener, so every booking link and
+  phone link on the site is covered without per-button markup:
+
+    book_click  any link to aurorabaycare.com (the "Schedule through Aurora
+                BayCare" button, plus any hand-written booking link in a page)
+    call_click  any tel: link
+
+  Enhanced Measurement's generic outbound `click` cannot see tel: links at all,
+  and it lumps the booking button in with every DOI citation, hence these.
+  Both are marked as key events in GA4 Admin. gtag is defined by the theme's
+  head.html; the typeof guard covers blocked or missing analytics.
+{%- endcomment -%}
+<script>
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || typeof gtag !== 'function') return;
+    var href = a.getAttribute('href');
+    var name = null;
+    if (href.indexOf('tel:') === 0) name = 'call_click';
+    else if (a.hostname && /(^|\.)aurorabaycare\.com$/.test(a.hostname)) name = 'book_click';
+    if (!name) return;
+    gtag('event', name, {
+      link_url: a.href,
+      link_text: (a.textContent || '').trim().slice(0, 100),
+      transport_type: 'beacon'
+    });
+  });
+</script>
