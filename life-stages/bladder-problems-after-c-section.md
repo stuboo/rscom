@@ -1,6 +1,6 @@
 ---
 layout: persona
-title: "Incontinence After a C-Section: Why It Happens"
+title: "Bladder Leaks After a C-Section: Why It Happens and What Helps"
 nav_title: "Can a C-Section Cause Bladder Problems?"
 parent: Life Stages & Pelvic Health
 nav_order: 8

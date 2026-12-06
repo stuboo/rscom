@@ -1,6 +1,6 @@
 ---
 layout: page
-title: "Overactive Bladder Medication Options"
+title: "Bladder Medications for Women: OAB Pills Compared"
 nav_title: Medications
 therapy_name: "Overactive Bladder Medication"
 parent: Urinary Incontinence Treatments
