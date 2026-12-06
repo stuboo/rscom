@@ -52,6 +52,8 @@ Rechargeable devices last 15 to 20 years or more. Recharge-free devices last abo
 - At 5 years, 89% still had at least a 50% improvement, and about 36% had no leaks
 - Long-term studies show benefit lasting more than 10 years in many patients
 
+{% include figures/snm-bowel-results.html %}
+
 ## Downsides
 
 SNM is a minor procedure, but it has risks. The most common problems are pain where the battery sits, tingling or changes in how the stimulation feels, and infection, which happens in about 3% to 11% of patients. Over 3 to 5 years, more than a third of patients in the early studies needed another procedure to adjust, replace, or remove the device. Newer devices can go through full-body MRI, which used to be a common reason to avoid SNM.
