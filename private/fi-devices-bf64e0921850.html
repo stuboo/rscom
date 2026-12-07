@@ -1,0 +1,240 @@
+---
+layout: null
+sitemap: false
+nav_exclude: true
+search_exclude: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+<title>Fecal incontinence: devices after first-line care · Ryan Stewart, DO</title>
+<style>
+  @page { size: letter; margin: 0; }
+  :root {
+    --ink: #1d2733;
+    --muted: #5a6876;
+    --navy: #1f3a5f;
+    --teal: #2a7a76;
+    --plum: #6b4a7a;
+    --line: #d9e0e6;
+    --wash: #f3f6f8;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: "Lato", "Liberation Sans", sans-serif;
+    color: var(--ink);
+    font-size: 9.4pt;
+    line-height: 1.38;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .page {
+    width: 8.5in; height: 11in;
+    padding: 0.38in 0.5in 0.36in;
+    display: flex; flex-direction: column;
+  }
+  header {
+    border-bottom: 2.5px solid var(--navy);
+    padding-bottom: 7px; margin-bottom: 10px;
+  }
+  .kicker {
+    font-size: 8pt; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--teal); font-weight: 700;
+  }
+  h1 {
+    font-size: 18.5pt; font-weight: 900; white-space: nowrap; color: var(--navy);
+    margin: 2px 0 0; letter-spacing: -0.01em; line-height: 1.1;
+  }
+  h2 {
+    font-size: 11.5pt; font-weight: 900; margin: 0 0 5px; color: var(--navy);
+  }
+  p { margin: 0 0 6px; }
+
+  /* pathway */
+  .pathway { margin-bottom: 11px; }
+  .steps { display: flex; gap: 0; margin: 4px 0 6px; }
+  .step {
+    flex: 1; background: var(--wash); padding: 6px 10px 6px 18px;
+    position: relative; font-size: 8.8pt; line-height: 1.25;
+    clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%, 10px 50%);
+    margin-left: -4px;
+  }
+  .step:first-child { clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%); margin-left: 0; padding-left: 10px; }
+  .step b { display: block; font-size: 7.4pt; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .step.devices { background: var(--navy); color: #fff; }
+  .step.devices b { color: #b9cbe0; }
+  .note { font-size: 9pt; color: var(--muted); margin: 0; }
+
+  /* device cards */
+  .devices-row { display: flex; gap: 14px; margin-bottom: 11px; }
+  .card {
+    flex: 1; border: 1px solid var(--line); border-top: 4px solid var(--teal);
+    border-radius: 3px; padding: 9px 11px 8px; display: flex; flex-direction: column;
+  }
+  .card.snm { border-top-color: var(--plum); }
+  .card h2 { margin-bottom: 1px; }
+  .card .sub { font-size: 8.3pt; color: var(--muted); margin-bottom: 6px; }
+  .stat {
+    display: flex; align-items: center; gap: 9px;
+    background: var(--wash); border-radius: 3px; padding: 5px 9px; margin: 2px 0 7px;
+  }
+  .stat .num { font-size: 22pt; font-weight: 900; color: var(--teal); line-height: 1; }
+  .card.snm .stat .num { color: var(--plum); }
+  .stat .lbl { font-size: 8.4pt; line-height: 1.25; color: var(--ink); }
+  dl { margin: 0; }
+  dt {
+    font-size: 7.4pt; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase;
+    color: var(--teal); margin-top: 5px;
+  }
+  .card.snm dt { color: var(--plum); }
+  dd { margin: 1px 0 0; }
+
+  /* bottom row */
+  .bottom-row { display: flex; gap: 14px; margin-bottom: 10px; }
+  .bottom-row > section { flex: 1; }
+  ul { margin: 0 0 5px; padding-left: 15px; }
+  li { margin-bottom: 2px; }
+  li::marker { color: var(--teal); }
+  .workup { font-size: 9pt; color: var(--muted); margin: 0; }
+
+  footer {
+    margin-top: auto;
+    background: var(--navy); color: #fff; border-radius: 3px;
+    padding: 8px 12px; display: flex; align-items: center; gap: 14px; font-size: 9.2pt;
+  }
+  footer .order { font-size: 7.4pt; letter-spacing: 0.1em; text-transform: uppercase; color: #b9cbe0; font-weight: 700; }
+  footer .big { font-size: 11pt; font-weight: 900; }
+  footer .div { width: 1px; align-self: stretch; background: rgba(255,255,255,.3); }
+  header { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+  .qr { display: flex; align-items: center; gap: 7px; font-size: 7.4pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); font-weight: 700; line-height: 1.25; }
+  .qr .qrsvg { width: 0.72in; height: 0.72in; display: block; }
+  sup { font-size: 6.5pt; line-height: 0; color: var(--muted); font-weight: 700; margin-left: 1px; }
+
+  /* web */
+  @media screen {
+    body { background: #eef2f5; }
+    .page { width: auto; max-width: 8.5in; height: auto; margin: 24px auto; background: #fff; box-shadow: 0 1px 6px rgba(0,0,0,.08); padding: 0.45in 0.5in; }
+    h1 { white-space: normal !important; }
+  }
+  .pdf { font-size: 8.5pt; font-weight: 700; color: var(--teal); text-decoration: none; border: 1.5px solid var(--teal); border-radius: 3px; padding: 4px 9px; white-space: nowrap; }
+  sup a { color: inherit; text-decoration: none; }
+  .refs { margin: 4px 0 14px; font-size: 8.6pt; }
+  .refs ol { margin: 0; padding-left: 18px; }
+  .refs li { margin-bottom: 4px; }
+  .refs a { color: var(--teal); word-break: break-word; }
+  footer { flex-wrap: wrap; }
+  @media (max-width: 700px) {
+    body { font-size: 10.5pt; }
+    .page { margin: 0; padding: 18px 16px; box-shadow: none; }
+    header { flex-direction: column; align-items: flex-start; }
+    .steps { flex-direction: column; gap: 4px; }
+    .step, .step:first-child { clip-path: none; margin-left: 0; padding: 7px 10px; border-radius: 3px; }
+    .devices-row, .bottom-row { flex-direction: column; }
+    footer { flex-direction: column; align-items: flex-start; }
+    footer .div { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div class="titles">
+      <div class="kicker">Aurora BayCare Urogynecology</div>
+      <h1>Fecal incontinence: devices after first-line care</h1>
+    </div>
+    <a class="pdf" href="fi-devices-bf64e0921850.pdf">Download PDF</a>
+  </header>
+
+  <section class="pathway">
+    <h2>Where devices fit</h2>
+    <div class="steps">
+      <div class="step"><b>Step 1</b>Stool consistency: fiber, loperamide, and a bile-acid binder when indicated</div>
+      <div class="step"><b>Step 2</b>Pelvic floor PT and biofeedback</div>
+      <div class="step devices"><b>Still leaking?</b>She is a candidate for either device below</div>
+    </div>
+    <p class="note">A sphincter defect on ultrasound doesn't usually change management.</p>
+  </section>
+
+  <div class="devices-row">
+    <section class="card eclipse">
+      <h2>Eclipse System</h2>
+      <div class="sub">Vaginal bowel control insert</div>
+      <p>Eclipse is a silicone vaginal insert with a balloon on its posterior side. The patient inflates the balloon with a hand pump, and it compresses the rectum through the rectovaginal septum. She deflates it to have a bowel movement. We fit it in the office in one short visit: we size her with fitting inserts, and she goes home with one to try. She takes it out to clean it and can wear it every day or only for exercise and travel.</p>
+      <div class="stat"><span class="num">73%</span><span class="lbl">had at least 50% fewer FI episodes at 3 months (LIBERATE trial)<sup><a href="#ref1">1</a></sup></span></div>
+      <dl>
+        <dt>Evidence</dt>
+        <dd>Among women who kept using it, 84% hit that mark at 3 months. At 12 months, 94% were satisfied and 80% rated themselves much or very much better.<sup><a href="#ref1">1,2</a></sup></dd>
+        <dt>Good fit</dt>
+        <dd>Women with urgency or passive FI who want to avoid a procedure or aren't good surgical candidates.</dd>
+        <dt>Poor fit</dt>
+        <dd>History of pelvic radiation, short vagina, prolapse past the hymen, active vaginal infection or erosion, pregnancy, or recent pelvic surgery. We treat severe atrophy with vaginal estrogen before fitting.</dd>
+        <dt>Coverage</dt>
+        <dd>Medicare Part B covers it (HCPCS A4563); with a supplement, most women pay little or nothing, and without one, about $330. Most commercial plans don't cover it yet, so we request prior authorization case by case.<sup><a href="#ref8">8,9</a></sup></dd>
+      </dl>
+    </section>
+
+    <section class="card snm">
+      <h2>Sacral neuromodulation</h2>
+      <div class="sub">Axonics, InterStim</div>
+      <p>We place a lead at the S3 nerve root and connect it to a small implanted stimulator, which modulates the reflexes that control the rectum and sphincter. SNM also treats urge urinary incontinence, overactive bladder, and non-obstructive urinary retention, so we prefer it when a patient leaks both urine and stool. She first goes through a 1–3 week test phase and keeps a bowel diary. If her FI episodes drop by half or more, we implant the permanent device. Each stage is a short outpatient procedure under light sedation.</p>
+      <div class="stat"><span class="num">83%</span><span class="lbl">had at least 50% fewer episodes at 12 months (pivotal trial)<sup><a href="#ref3">3</a></sup></span></div>
+      <dl>
+        <dt>Evidence</dt>
+        <dd>Episodes fell from about 9 a week to 2, and 41% became fully continent. At 5 years, 89% still had at least 50% improvement, and over 80% keep the benefit past 14 years.<sup><a href="#ref3">3–5</a></sup></dd>
+        <dt>Devices</dt>
+        <dd>Both brands make rechargeable and recharge-free models that last 15+ years, and current systems allow full-body 1.5T and 3T MRI.<sup><a href="#ref5">5</a></sup></dd>
+        <dt>Downsides</dt>
+        <dd>Implant-site pain and infection (3–11%). About a third of patients need a revision or replacement within 5 years.<sup><a href="#ref5">5,6</a></sup></dd>
+        <dt>Poor fit</dt>
+        <dd>Constipation-predominant symptoms, or a patient who can't manage a handheld programmer.</dd>
+      </dl>
+    </section>
+  </div>
+
+  <div class="bottom-row">
+    <section>
+      <h2>Why we rarely offer sphincter repair</h2>
+      <p>Overlapping sphincteroplasty helps in the short term, but most patients lose the benefit. Fewer than half stay continent beyond 5 years, and some series report only 10–14%.<sup><a href="#ref5">5,7</a></sup> Neuromodulation lasts longer and carries less morbidity, so we use it instead of repair for most women remote from delivery.<sup><a href="#ref5">5,6</a></sup> We reserve sphincteroplasty for a recent, isolated sphincter defect, such as an obstetric anal sphincter injury that failed primary repair.</p>
+    </section>
+    <section>
+      <h2>Always happy to see women with</h2>
+      <ul>
+        <li>FI that still bothers them after stool optimization, with or without PT</li>
+        <li>Combined urinary and bowel leakage</li>
+        <li>A preference for a non-drug, non-surgical option (Eclipse)</li>
+      </ul>
+      <p class="workup">You don't need to add any workup beyond your usual evaluation: stool optimization, endoscopy, and manometry when indicated.</p>
+    </section>
+  </div>
+
+  <section class="refs">
+    <h2>References</h2>
+    <ol>
+      <li id="ref1">Richter HE, Matthews CA, Muir T, et al. A vaginal bowel-control system for the treatment of fecal incontinence. <i>Obstet Gynecol</i>. 2015;125(3):540-547. <a href="https://doi.org/10.1097/AOG.0000000000000639">doi.org/10.1097/AOG.0000000000000639</a></li>
+      <li id="ref2">Richter HE, Dunivan G, Brown HW, et al. A 12-month clinical durability of effectiveness and safety evaluation of a vaginal bowel control system for the nonsurgical treatment of fecal incontinence. <i>Female Pelvic Med Reconstr Surg</i>. 2019;25(2):113-119. <a href="https://doi.org/10.1097/SPV.0000000000000681">doi.org/10.1097/SPV.0000000000000681</a></li>
+      <li id="ref3">Wexner SD, Coller JA, Devroede G, et al. Sacral nerve stimulation for fecal incontinence: results of a 120-patient prospective multicenter study. <i>Ann Surg</i>. 2010;251(3):441-449. <a href="https://doi.org/10.1097/SLA.0b013e3181cf8ed0">doi.org/10.1097/SLA.0b013e3181cf8ed0</a></li>
+      <li id="ref4">Hull T, Giese C, Wexner SD, et al. Long-term durability of sacral nerve stimulation therapy for chronic fecal incontinence. <i>Dis Colon Rectum</i>. 2013;56(2):234-245. <a href="https://doi.org/10.1097/DCR.0b013e318276b24c">doi.org/10.1097/DCR.0b013e318276b24c</a></li>
+      <li id="ref5">Meyer I, Richter HE. Accidental bowel leakage/fecal incontinence: evidence-based management. <i>Obstet Gynecol Clin North Am</i>. 2021;48(3):467-485. <a href="https://doi.org/10.1016/j.ogc.2021.05.003">doi.org/10.1016/j.ogc.2021.05.003</a></li>
+      <li id="ref6">Brown HW, Dyer KY, Rogers RG. Management of fecal incontinence. <i>Obstet Gynecol</i>. 2020;136(4):811-822. <a href="https://doi.org/10.1097/AOG.0000000000004054">doi.org/10.1097/AOG.0000000000004054</a></li>
+      <li id="ref7">Glasgow SC, Lowry AC. Long-term outcomes of anal sphincter repair for fecal incontinence: a systematic review. <i>Dis Colon Rectum</i>. 2012;55(4):482-490. <a href="https://doi.org/10.1097/DCR.0b013e3182468c22">doi.org/10.1097/DCR.0b013e3182468c22</a></li>
+      <li id="ref8">Laborie. Reimbursement: Eclipse HCPCS code A4563 and 2025 Medicare DMEPOS national average payment. <a href="https://www.laborie.com/education/reimbursement/">www.laborie.com/education/reimbursement/</a></li>
+      <li id="ref9">Aetna. Clinical Policy Bulletin 0611: Fecal incontinence treatments. <a href="https://www.aetna.com/cpb/medical/data/600_699/0611.html">www.aetna.com/cpb/medical/data/600_699/0611.html</a></li>
+    </ol>
+  </section>
+
+  <footer>
+    <div><div class="order">Epic referral order</div><div class="big">“Service to Urogynecology”</div></div>
+    <div class="div"></div>
+    <div>Aurora BayCare · 2845 Greenbrier Rd, Green Bay<br><b>(920) 288-8100</b></div>
+    <div class="div"></div>
+    <div>Pelvic floor PT with Kelly Gerl<br>is at the same location.</div>
+  </footer>
+
+</div>
+</body>
+</html>
