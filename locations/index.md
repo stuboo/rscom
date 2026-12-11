@@ -26,10 +26,10 @@ I'm a fellowship-trained urogynecologist in Green Bay, Wisconsin, and I see wome
 
 My office is in Green Bay, Wisconsin. I split my week between clinic visits and surgery. If you live farther away, we can do your first consultation and many follow-up visits by telehealth. You'll still need to come in for a pelvic exam, bladder testing, or a procedure, and we'll try to group those into as few trips as we can.
 
-{%- assign gb_page = site.pages | where: "permalink", "/locations/green-bay/urinary-incontinence" | first %}
+
 ## Northeast Wisconsin
 
-- {% if gb_page %}[Green Bay]({{ gb_page.url }}){% else %}Green Bay{% endif %}: home practice
+- [Green Bay](/locations/green-bay): home practice
 - Appleton and the Fox Cities: 40 minutes
 - Brillion: 30 minutes
 - Manitowoc: 45 minutes
