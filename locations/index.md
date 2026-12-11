@@ -1,12 +1,21 @@
 ---
-last_modified_at: 2026-05-29
+last_modified_at: 2026-12-11
 layout: page
 title: Areas We Serve
 nav_order: 6
 description: "Dr. Ryan Stewart provides urogynecological care to patients across Northeast Wisconsin and Michigan's Upper Peninsula. Find care near you."
-last_evidence_review: 2026-11-05
+last_evidence_review: 2026-12-11
 permalink: /locations
 has_children: false
+redirect_from:
+  - /locations/appleton/urinary-incontinence
+  - /locations/appleton/overactive-bladder
+  - /locations/appleton/pelvic-organ-prolapse
+  - /locations/appleton/fecal-incontinence
+  - /locations/brillion/urinary-incontinence
+  - /locations/brillion/overactive-bladder
+  - /locations/brillion/pelvic-organ-prolapse
+  - /locations/brillion/fecal-incontinence
 ---
 
 # Areas we serve
@@ -17,33 +26,23 @@ I'm a fellowship-trained urogynecologist in Green Bay, Wisconsin, and I see wome
 
 My office is in Green Bay, Wisconsin. I split my week between clinic visits and surgery. If you live farther away, we can do your first consultation and many follow-up visits by telehealth. You'll still need to come in for a pelvic exam, bladder testing, or a procedure, and we'll try to group those into as few trips as we can.
 
-<!-- City links are generated from published location pages. A city appears only once at least one of its pages clears medical review; each links to that city's urinary-incontinence page (or its first published page). A region heading is hidden entirely when none of its cities are live yet. -->
-{%- assign regions = "Northeast Wisconsin=green-bay;Green Bay;Home practice|appleton;Appleton;30 minutes|brillion;Brillion;30 minutes|oshkosh;Oshkosh;50 minutes|fond-du-lac;Fond du Lac;1 hour|manitowoc;Manitowoc;45 minutes|sheboygan;Sheboygan;1 hour##Michigan's Upper Peninsula=marquette;Marquette;3 hours (telehealth available)|escanaba;Escanaba;2 hours (telehealth available)|menominee;Menominee;1 hour 15 minutes|iron-mountain;Iron Mountain;2 hours (telehealth available)" | split: "##" -%}
-{%- for region in regions -%}
-  {%- assign region_parts = region | split: "=" -%}
-  {%- assign region_name = region_parts[0] -%}
-  {%- assign cities = region_parts[1] | split: "|" -%}
-  {%- capture items -%}
-    {%- for city in cities -%}
-      {%- assign c = city | split: ";" -%}
-      {%- assign city_pages = site.pages | where: "location_slug", c[0] -%}
-      {%- if city_pages.size > 0 -%}
-        {%- assign target = city_pages.first -%}
-        {%- for cp in city_pages -%}{%- if cp.condition_slug == "urinary-incontinence" -%}{%- assign target = cp -%}{%- endif -%}{%- endfor -%}
-  <li><a href="{{ target.url }}">{{ c[1] }}</a> — {{ c[2] }}</li>
-      {%- endif -%}
-    {%- endfor -%}
-  {%- endcapture -%}
-  {%- assign trimmed = items | strip -%}
-  {%- if trimmed != "" %}
+{%- assign gb_page = site.pages | where: "permalink", "/locations/green-bay/urinary-incontinence" | first %}
+## Northeast Wisconsin
 
-## {{ region_name }}
+- {% if gb_page %}[Green Bay]({{ gb_page.url }}){% else %}Green Bay{% endif %}: home practice
+- Appleton and the Fox Cities: 40 minutes
+- Brillion: 30 minutes
+- Manitowoc: 45 minutes
+- Oshkosh: 50 minutes
+- Fond du Lac: 1 hour
+- Sheboygan: 1 hour
 
-<ul>
-{{ items }}
-</ul>
-  {%- endif -%}
-{%- endfor %}
+## Michigan's Upper Peninsula
+
+- Menominee: 1 hour 15 minutes
+- Escanaba: 2 hours (telehealth available)
+- Iron Mountain: 2 hours (telehealth available)
+- Marquette: 3 hours (telehealth available)
 
 ## Conditions I treat
 
